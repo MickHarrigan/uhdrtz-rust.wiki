@@ -1,0 +1,1 @@
+## This is all the Hardware that is used and why
