@@ -8,4 +8,4 @@
 Below is a still piece of artwork that when spun at an increased speed becomes animated.
 
 
-![Still Image](https://raw.githubusercontent.com/clostoski/UHDRTZ-Capstone/main/Backend/TestImage.bmp | width= 100)
+<img src= "https://raw.githubusercontent.com/clostoski/UHDRTZ-Capstone/main/Backend/TestImage.bmp" width="700" height="700">
