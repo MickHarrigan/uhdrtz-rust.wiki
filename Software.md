@@ -1,1 +1,0 @@
-What pieces of software was used/edited
