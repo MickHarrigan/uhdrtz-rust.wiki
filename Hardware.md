@@ -16,4 +16,13 @@ The Camera used for this project will be the Econ Systems See3CAM_CU135. This ca
   - Frame Rate:
     - Full HD @ 60 fps, 4k @ 30 fps & VGA @ 120 fps
     - Up to 816 fps for Custom ROI*
-      - Refer to the datasheet for complete frame rate details.
+      - Refer to the datasheet for complete frame rate details. <https://www.e-consystems.com/4k-usb-camera.asp>
+    - Output format: Uncompressed UYVY and Compressed MJPEG
+    - Supported OS: Windows, Linux, Android ** and MAC ***
+    - iHDR support
+    - Unique ID for each camera
+  - Interface:
+    - USB 3.1 Gen 1
+    - Type-C reversible interface connector
+    - UVC compliant - no additional drivers required
+    - Backward compatible with USB 2.0 hosts
