@@ -1,4 +1,4 @@
-# Hardware Used
+## Hardware Used
 
 This file will cover all hardware components included in the UHDRTZ kit. It will also cover basic setup and descriptions of the comonents for a more in depth explination of how to use them. The components covered are as followed.
 
@@ -13,7 +13,7 @@ This file will cover all hardware components included in the UHDRTZ kit. It will
 The Camera used for this project will be the Econ Systems See3CAM_CU135. This camera has one USB-C 3.0 port. It has a 13MP fixed lens with good low light performance and iHDR support. This camera was chosen for this project due to its small form factor and easy setup.
 
 - **Key Features**
-  - Frame Rate:
+  - **Frame Rate:**
     - Full HD @ 60 fps, 4k @ 30 fps & VGA @ 120 fps
     - Up to 816 fps for Custom ROI*
       - Refer to the datasheet for complete frame rate details. <https://www.e-consystems.com/4k-usb-camera.asp>
@@ -21,8 +21,46 @@ The Camera used for this project will be the Econ Systems See3CAM_CU135. This ca
     - Supported OS: Windows, Linux, Android ** and MAC ***
     - iHDR support
     - Unique ID for each camera
-  - Interface:
+  - **Interface:**
     - USB 3.1 Gen 1
     - Type-C reversible interface connector
     - UVC compliant - no additional drivers required
     - Backward compatible with USB 2.0 hosts
+  - **Module Features:**
+    - Sensor: AR1334 from onsemi&reg;
+    - Focus Type: Fixed focus
+    - Sensor Resolution: 13MP
+    - Chroma: Color
+    - Shutter Type: Electronic Rolling Shutter with global reset mode #
+    - Optical Formal: 1/3.2"
+    - Output Format: Uncompressed UYVY and Compressed MJPEG
+    - Pixel Size: 1.1 $\mu m$ x 1.1 $\mu m$
+    - Sensor Active Area: 4208 (H) x 3210 (V)
+    - Array Size: 4280 x 3120 Pixel
+    - Responsivity: 4700 e-/lux-sec
+    - SNR: 37 dB
+    - Dynamic Range: 69 dB (nice)
+    - FOV: 67&deg;(D), 56&deg;(H), 43&deg;(V) (with the lens provided by e-con)
+  - **Electrical and mechanical:**
+    - Operating Voltage: 5 v +/- 5%
+    - Operating Temerature Range: Without Enclosure: -30&deg;C to 70&deg;C
+    - Power Requirements: Max: 1.99W, Min: 1.04W
+    - SIze in mm (l x b h):
+      - Without Lens: 35.3 x 35.3 x 29 mm
+    - Board Weight:
+      - Without Lens: 55.5 Grams
+      - With Lens: 63.5 Grams
+  - Miscellaneous:
+    - Compliance: FCC, RoHS
+
+*- Not supported by default. Requires firmware customization for higher framerates with Custom ROI resolutions.
+
+**- Customers interesed to work on Android would require e-con SDK
+
+***- For MAC OS support please contact camerasolutions@e-consystems.com
+
+#- Rolling shutter is supported in the default firmware. Customized firmware/hardware is required to use a rolling shutter with Global reset mode.
+
+### Mini PC
+
+The Mini PC used in this project is the
