@@ -63,4 +63,16 @@ The Camera used for this project will be the Econ Systems See3CAM_CU135. This ca
 
 ### Mini PC
 
-The Mini PC used in this project is the
+The Mini PC used in this project is the GMKtec Intel 11th i5 1135G7 Mini PC--NucBox 2 Plus.
+
+- OS: Debian 11
+- CPU: Intel 11th i5 1135g7
+- Graphics: Intel&reg; Iris&reg; Xe Graphics
+- RAM: 16GB DDR4 3200 MHz
+- Memory: 512GB NVMe SSD
+- Wi-Fi: Wi-Fi 6, BT 5.2
+- Ports:
+  - 1x Type-C Thunderbolt 4
+  - 2x HDMI 2.0 (4k@60Hz)
+  - 4x USB-A 3.2
+  - 1x RJ45 Ethernet Port
