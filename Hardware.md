@@ -76,3 +76,7 @@ The Mini PC used in this project is the GMKtec Intel 11th i5 1135G7 Mini PC--Nuc
   - 2x HDMI 2.0 (4k@60Hz)
   - 4x USB-A 3.2
   - 1x RJ45 Ethernet Port
+
+### Crank Housing
+The crank houseing will hold the arduino and rotary encoder. A wheel will be attached to the rotary encoder to allow for the user to turn the crank. The arduino will be used to read the encoder and send the data to the mini pc.
+
