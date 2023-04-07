@@ -1,4 +1,4 @@
-## Welcome to the Ultra High Definition Real Time Zoetrope Wiki
+## Welcome to the Ultra High Definition Real Time Zoetrope (UHDRTZ) Wiki
 This collection of documents show the functionality and components of everything with this installation.
 
 
