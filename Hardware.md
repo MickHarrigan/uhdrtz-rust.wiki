@@ -80,3 +80,35 @@ The Mini PC used in this project is the GMKtec Intel 11th i5 1135G7 Mini PC--Nuc
 ### Crank Housing
 The crank houseing will hold the arduino and rotary encoder. A wheel will be attached to the rotary encoder to allow for the user to turn the crank. The arduino will be used to read the encoder and send the data to the mini pc.
 
+- Arduino
+  - Arduino Nano 33 BLE
+  - Microcontroller: nRF52840
+  - Operating Voltage: 3.3V
+  - Input Voltage (recommended): 7-12V
+  - Input Voltage (limit): 6-20V
+  - DC Current per I/O Pins: 15 mA
+  - Clock Speed: 64 MHz
+  - CPU Flash Memory: 1MB (nRF52840)
+  - SRAM: 256KB (nRF52840)
+  - EEPROM: none
+  - Digital I/O Pins: 14
+  - PWM Pins: all digital pins
+  - UART: 1
+  - SPI: 1
+  - I2C: 1
+  - Analog Input Pins: 8 (ADC 12 bit 200 ksamples)
+  - Analog Output Pins: Only Through PWM (no DAC)
+  - External Interrupts: all digital pins
+  - LED_BUILTIN: 13
+  - USB: Native in the nRF52840 Processor
+  - Length: 45 mm
+  - WidthL 18 mm
+  - Weight: 5 gr (with headers)
+- Rotary Encoder
+  - Model: KY-040
+  - Type: Incremental Rotary Encoder
+  - Cycles per revolution (CPR): 20
+  - Working voltage: 0 - 5V
+  - Material: PCB + Brass
+  Dimensions: 32 x 19 x 30 mm
+
