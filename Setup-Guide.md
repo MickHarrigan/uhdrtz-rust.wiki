@@ -67,5 +67,10 @@ At this point, the screen will be displaying a circular view of the camera's inp
         - Left
             - This will place the image on the left half of the screen and only display one quarter of the timage
     - **Note:** The user can change the location and size of the image at any time by useing the arrow keys (for position) and useing PageUp/PageDown (for size)
+
+![alt text](https://github.com/clostoski/uhdrtz-images/blob/main/presets.png?raw=true)
+
 4. Rotational Speed Threshold
     - This sets the speed that the crank will need to be spun in order for the zoetrope image to reach max speed (Speed at which animation happens).
+
+![alt text](https://github.com/clostoski/uhdrtz-images/blob/main/speed.png?raw=true)
