@@ -54,7 +54,7 @@ There are six sections total to the startup screen.
 
 ![alt text](https://github.com/clostoski/uhdrtz-images/blob/main/Application%20screen.png?raw=true)
 
-At this point, the screen will be displaying a circular view of the camera's input. To open up the setting, press **SPACE**. This will open up the user interface as well as show the crosshairs. The user can utilize the crosshairs to line up the camera perfectly with the art so that the center of rotation of the art is the same as the cameras. Upon opening the settings, the user will also have access to several sub menus. 
+At this point, the screen will be displaying a circular view of the camera's input. To open up the settings, press **SPACE**. This will open up the user interface as well as show the crosshairs. The user can utilize the crosshairs to line up the camera perfectly with the art so that the center of rotation of the art is the same as the cameras. Upon opening the settings, the user will also have access to several sub menus. 
 
 1. Effects
     - The effects menu will allow the user to change the in camera settings. The settings are as follows:
