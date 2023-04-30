@@ -1,7 +1,7 @@
 ## Introduction
 This will be an in-depth instructional manual for getting the High- Definition Real Time Zoetrope system up and running.
 
-## Whats Included & Whats Needed
+### Whats Included & Whats Needed
 The following list are all item that will be included in the UHDRTZ kit. This section will also cover what will be needed during the installatin process.
 - INCLUDED
     - Mini PC
