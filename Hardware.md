@@ -112,3 +112,7 @@ The crank houseing will hold the arduino and rotary encoder. A wheel will be att
   - Material: PCB + Brass
   Dimensions: 32 x 19 x 30 mm
 
+  In the case that the Arduino becomes detatched from the Rotary encoder, please refer to the following diagram for reconnection. 
+
+  ![alt text](https://github.com/clostoski/uhdrtz-images/blob/main/rotaryencoder_arduino.png?raw=true)
+

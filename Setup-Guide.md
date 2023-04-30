@@ -1,10 +1,25 @@
 ## Introduction
 This will be an in-depth instructional manual for getting the High- Definition Real Time Zoetrope system up and running.
 
+## Whats Included & Whats Needed
+The following list are all item that will be included in the UHDRTZ kit. This section will also cover what will be needed during the installatin process.
+- INCLUDED
+    - Mini PC
+    - AC Power Cable
+    - 4K USB-C Camera
+    - USB-A to USB-C Cable
+    - Micro USB to USB-A Cable
+    - Crank Housing
+        - Aduino
+        - Rotary Encoder
+- Suggested items for setup
+    - Level
+    - Tape
+    - USB Keyboard & Mouse
+
 ### Where to start
 
-Set up the still piece of artwork on the wall and make sure it's securly placed.
-You want to set up the camera in front of the still piece of artwork and secure the camera on the tripod and place the Arduino in a secure place. 
+Once the artwork is installed, place the camera so that is points towards the center of the artwork and is directly in line with the center of the artwork. If you are pointing the camera down to look at the artwork on the floor, a level would be useful. Mount the Mini PC close to the camera. Attatch the camera to the Mini PC using the USB-C to USB-A cable. Plug the AC Power Cable into the mini and connect it to a standard outlet. Set up the crank houseing on the floor where users can reach it. Connect the Micro USB to USB-A Cable to the arduino within the crank houseing and string the cable through the whole in the bottom of the crank housing. Connect that cable to power (**Note:** best option is to use a USB-A to wall socket brick and connect the arduino directly to power). At this point you can plug in a USB Keyboard & Mouse into the Mini PC. Lastly, connect the Mini PC to an external monitor (4K Projector). You can now power on the PC. 
 
 
 ### Starting The Program
