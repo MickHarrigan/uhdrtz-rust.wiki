@@ -4,7 +4,7 @@
 The entire UHDRTZ is built on the [Bevy Game Engine](https://bevyengine.org/) with version 0.10.0. This is what defines the whole paradigm used.
 
 The codebase consists of the following structure:
-```
+<pre>
  .
 ├──  assets
 │  ├──  audio
@@ -43,7 +43,7 @@ The codebase consists of the following structure:
    ├──  Home.md
    ├──  Setup-Guide.md
    └──  Software.md
-```
+</pre>
 
 At the top of this is the `src/` directory where all the actual source code is stored.
 
