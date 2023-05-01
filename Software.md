@@ -8,6 +8,6 @@ What pieces of software was used/edited
 * Rust to provide the output frame rate
 * Rust to write the GUI implementation
 * Rust to work on different effects of the image
-* > Saturation
-* > Light balance
-* > Gamma
+       * Saturation
+       * Light balance
+       * Gamma
