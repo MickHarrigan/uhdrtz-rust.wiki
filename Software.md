@@ -6,3 +6,8 @@ What pieces of software was used/edited
 * Rust to allow the audio to be outputted no matter the rotation of the crank on the Arduino
 * Rust to provide the output resolution 
 * Rust to provide the output frame rate
+* Rust to write the GUI implementation
+* Rust to work on different effects of the image
+* > Saturation
+* > Light balance
+* > Gamma
