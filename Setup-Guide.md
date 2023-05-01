@@ -2,7 +2,7 @@
 This will be an in-depth instructional manual for getting the High- Definition Real Time Zoetrope system up and running.
 
 ### Whats Included & Whats Needed
-The following list are all item that will be included in the UHDRTZ kit. This section will also cover what will be needed during the installatin process.
+The following list are all item that will be included in the UHDRTZ kit. This section will also cover what will be needed during the installation process.
 - INCLUDED
     - Mini PC
     - AC Power Cable
@@ -10,7 +10,7 @@ The following list are all item that will be included in the UHDRTZ kit. This se
     - USB-A to USB-C Cable
     - Micro USB to USB-A Cable
     - Crank Housing
-        - Aduino
+        - Arduino
         - Rotary Encoder
 - Suggested items for setup
     - Level
@@ -23,12 +23,12 @@ This section will cover the setup of the physical system. The installation of th
 - Place the camera so that is points towards the center of the artwork and is directly in line with the center of the artwork.
     - If you are pointing the camera down to look at the artwork on the floor, a level would be useful. 
 - Mount the Mini PC close to the camera. 
-    - Attatch the camera to the Mini PC using the USB-C to USB-A cable. 
+    - Attach the camera to the Mini PC using the USB-C to USB-A cable. 
     - Plug the AC Power Cable into the mini and connect it to a standard outlet. 
-- Set up the crank houseing on the floor where users can reach it. 
-    - Connect the Micro USB to USB-A Cable to the arduino within the crank houseing and string the cable through the whole in the bottom of the crank housing. 
+- Set up the crank housing on the floor where users can reach it. 
+    - Connect the Micro USB to USB-A Cable to the Arduino within the crank housing and string the cable through the whole in the bottom of the crank housing. 
     - Connect that cable to power 
-    - (**Note:** best option is to use a USB-A to wall socket brick and connect the arduino directly to power)
+    - (**Note:** best option is to use a USB-A to wall socket brick and connect the Arduino directly to power)
 - Plug in a USB Keyboard & Mouse into the Mini PC. 
 - Connect the Mini PC to an external monitor (4K Projector). 
 - Power on the PC. 
@@ -45,22 +45,22 @@ There are six sections total to the startup screen.
 ![alt text](https://github.com/clostoski/uhdrtz-images/blob/main/startup_options.png?raw=true)
 
 1. Camera
-    - This dropdown menu allows users to select from the avaliable connected cameras.
+    - This drop-down menu allows users to select from the available connected cameras.
 2. Quality
-    - This dropdown menu allows users to select their desired screen resolution and frame rate.
+    - This drop-down menu allows users to select their desired screen resolution and frame rate.
     - i.e. 1080p at 60 FPS
 3. Crank
-    - This section shows whether the crank box arduino is connected to the Mini PC through bluetooth or not.
+    - This section shows whether the crank box Arduino is connected to the Mini PC through Bluetooth or not.
     - When it is not connected there will be a spinning loading symbol
-    - If the arduino fails to connect automatically check that the arduino if powered on. If it is powered on and not connecting, press the small button on the arduino once to reset it.
+    - If the Arduino fails to connect automatically check that the Arduino if powered on. If it is powered on and not connecting, press the small button on the Arduino once to reset it.
 3. Audio
-    - This dropdown allows you to select from all loaded audio files. The UHDRTZ comes with one pre-loaded audio file.
+    - This drop-down allows you to select from all loaded audio files. The UHDRTZ comes with one pre-loaded audio file.
     - If users wish to add a different audio file, press the **Open Audio Location** button to the right of the audio section.
 4. Slices
-    - This text box allows users to input the number of *slices* the displayed piece of art has. This will help determin the rotation speed and framerate of the program.
+    - This text box allows users to input the number of *slices* the displayed piece of art has. This will help determine the rotation speed and frame-rate of the program.
 5. Continue
     - Once all settings are set to the users satisfaction, press the continue button to launch the full application
-    - **Note:** The Continue button will not be pressable until the crank arduino is connected through bluetooth.
+    - **Note:** The Continue button will not be press-able until the crank Arduino is connected through Bluetooth.
 
 ## Using the Program
 
@@ -73,7 +73,7 @@ At this point, the screen will be displaying a circular view of the camera's inp
         - Brightness
         - Contrast
         - Saturation
-        - Camma
+        - Gamma
         - White Balance
 
 ![alt text](https://github.com/clostoski/uhdrtz-images/blob/main/Effects.png?raw=true)
@@ -92,8 +92,8 @@ At this point, the screen will be displaying a circular view of the camera's inp
         - Right
             - This will place the image on the right half of the screen and only display one quarter of the image
         - Left
-            - This will place the image on the left half of the screen and only display one quarter of the timage
-    - **Note:** The user can change the location and size of the image at any time by useing the arrow keys (for position) and useing PageUp/PageDown (for size)
+            - This will place the image on the left half of the screen and only display one quarter of the image
+    - **Note:** The user can change the location and size of the image at any time by using the arrow keys (for position) and using PageUp/PageDown (for size)
 
 ![alt text](https://github.com/clostoski/uhdrtz-images/blob/main/presets.png?raw=true)
 
