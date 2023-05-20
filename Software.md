@@ -99,10 +99,6 @@ There are some constants that are required that are pre-defined on the arduino i
 The data that is stored is the rotation value from the arduino or if the arduino is connected. The major functions are `get_bluetooth_data` and `find_crank_arduino`.
 These have a lot of boilerplate to them that really the gist is that in `find_crank_arduino` the arduino is connected to and stored to the computer then in `get_bluetooth_data` the data is constantly read into `RotationInterval`.
 
-### Camera TODO: MAKE THIS A SEPARATE SECTION
-This is the plugin for setting up the physical camera and getting its images.
-The data containers 
-
 ### GUI
 This is the plugin that controls the debug GUI that appears while running the full system. It is contained in `src/gui.rs`. 
 The important structures are that of the `UiState` and `ColorSettings`.
